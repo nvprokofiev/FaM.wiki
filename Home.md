@@ -1,1 +1,1 @@
-<a href="https://ibb.co/VN25Nnf"><img src="https://i.ibb.co/VN25Nnf/start-iphonexspacegrey-portrait.png" alt="start-iphonexspacegrey-portrait" border="0"></a>
+<a href="https://ibb.co/VN25Nnf"><img src="https://i.ibb.co/pPJ5PVY/start-iphonexspacegrey-portrait.png" alt="start-iphonexspacegrey-portrait" border="0"></a><br /><a target='_blank' href='https://ru.imgbb.com/'>добавить фото</a><br />
