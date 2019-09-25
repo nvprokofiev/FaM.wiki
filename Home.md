@@ -1,1 +1,1 @@
-![on start](https://ibb.co/VN25Nnf)Welcome to the FaM wiki!
+<a href="https://ibb.co/VN25Nnf"><img src="https://i.ibb.co/VN25Nnf/start-iphonexspacegrey-portrait.png" alt="start-iphonexspacegrey-portrait" border="0"></a>
